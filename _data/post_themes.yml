@@ -1,6 +1,9 @@
 # Blog index grouping: themes newest-first, each with the episode slugs
 # (post filename without date) that belong to it. Posts not listed anywhere
 # fall into a "More Episodes" section at the bottom of the blog index.
+- name: "Shark! the Herald Angels Sing"
+  banner: "/assets/banner-december-shark.svg"
+  movies: ["santa-jaws-2018", "avalanche-sharks-2013"]
 - name: "Happy ThankSlaughter"
   pic: "/assets/theme-happy-thankslaughter.svg"
   movies: ["pilgrim-2019"]
